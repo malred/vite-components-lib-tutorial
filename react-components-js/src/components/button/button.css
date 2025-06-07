@@ -1,0 +1,18 @@
+button {
+    &.base {
+        @apply text-white shadow-sm rounded-md bg-gradient-to-tr from-sky-600 to-blue-200 p-2;
+        @apply hover:scale-90 active:scale-105;
+    }
+
+    &.lg {
+        @apply px-8 py-6 text-lg;
+    }
+
+    &.md {
+        @apply px-6 py-4 text-base;
+    }
+
+    &.sm {
+        @apply px-2 py-1 text-sm;
+    }
+}
